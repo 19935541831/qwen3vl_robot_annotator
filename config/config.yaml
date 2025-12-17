@@ -1,0 +1,7 @@
+velocity_threshold: 0.01 # 速度阈值
+delta_gripper_threshold: 0.01 # 夹爪变化阈值
+direction_eps: 0.000 # 方向误差阈值
+closed_gripper_threshold: 0.01 # 夹爪闭合阈值
+open_gripper_threshold: 0.99 # 夹爪打开阈值
+direction_ratio_threshold: 0.2 # 方向比率阈值
+min_idle_frames: 3 # 最小静止帧数
